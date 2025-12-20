@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+    background-color: rgb(207, 238, 240);
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+.container{
+  display: flex;
+  flex-wrap: wrap;
+  
+  justify-content: space-between;
+  align-items: center;
+  
+}
+.user-form{
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  width: 50%;
+  border-right: 1px solid #000;
+  text-align: center;
+  flex-direction: column;
+  gap: 15px;
+  
+  
+}
+.user-form input, button{
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  gap: 10px;
+  
+  
+}
+.user-list{
+  width: 50%;
+  justify-content: center;
+  display: flex;
+  padding: 20px;
+  width: 50%;
+  text-align: center;
+  flex-direction: column;
+  gap: 15px;
+  
+  
+}
+.user-field{
+  padding: 5px;
+}
+
+#btn-user{
+  margin-top: 5px;
+  padding: 10px;
+  
+  
+}
+.delete-user{
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  
+  
+
+
+}
+.user-list button{
+  
+  background-color: antiquewhite;
+}
